@@ -1,0 +1,35 @@
+.th {
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: left;
+  white-space: nowrap;
+  user-select: none;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-elevated);
+  cursor: pointer;
+  transition: color var(--duration-100) var(--ease-out);
+}
+.th:hover {
+  color: var(--text-primary);
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.arrow {
+  display: inline-flex;
+  opacity: 0;
+  color: var(--accent);
+  transition: opacity var(--duration-100) var(--ease-out), transform var(--duration-150) var(--ease-out);
+  margin-left: 2px;
+}
+.visible {
+  opacity: 1;
+}

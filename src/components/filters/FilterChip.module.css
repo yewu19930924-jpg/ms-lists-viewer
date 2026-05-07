@@ -1,0 +1,31 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 3px 10px;
+  background: var(--accent-light);
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--accent);
+  animation: scaleIn var(--duration-200) var(--ease-out);
+}
+
+.label {
+  white-space: nowrap;
+}
+
+.remove {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border-radius: var(--radius-full);
+  color: var(--accent);
+  opacity: 0.6;
+  transition: opacity var(--duration-100) var(--ease-out);
+}
+.remove:hover {
+  opacity: 1;
+}

@@ -1,0 +1,77 @@
+.panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: var(--detail-panel-width);
+  max-width: 90vw;
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-panel);
+  z-index: var(--z-detail-panel);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform var(--duration-300) var(--ease-out);
+  border-left: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.open {
+  transform: translateX(0);
+}
+
+.backdrop {
+  display: none;
+}
+
+.body {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.empty {
+  padding: var(--space-6) var(--space-5);
+  color: var(--text-tertiary);
+  text-align: center;
+  font-size: var(--text-sm);
+}
+
+.metadata {
+  padding: var(--space-4) var(--space-5);
+  border-top: 1px solid var(--border);
+  background: var(--bg-elevated);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.metaItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.metaLabel {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+.metaValue {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .panel {
+    width: 100%;
+    max-width: 100%;
+  }
+  .backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: var(--z-detail-backdrop);
+    animation: fadeIn var(--duration-200) var(--ease-out);
+  }
+}

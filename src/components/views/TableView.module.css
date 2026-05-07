@@ -1,0 +1,40 @@
+.wrapper {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.row {
+  cursor: pointer;
+  transition: background var(--duration-100) var(--ease-out);
+}
+.row:hover {
+  background: var(--bg-elevated);
+}
+.row:active {
+  background: var(--bg-inset);
+}
+.row:last-child td {
+  border-bottom: none;
+}
+
+.td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--divider);
+  white-space: nowrap;
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cellText {
+  color: var(--text-primary);
+}
